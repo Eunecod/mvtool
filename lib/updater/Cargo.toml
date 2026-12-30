@@ -1,0 +1,16 @@
+# Cargo.toml
+
+[package]
+name = "updater"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { version = "1.0.229", features = ["derive"] }
+thiserror = "2.0.21"
+smol = "2.0.2"
+self-replace = "1.5.1"
+surf = "2.3.2"
+mvcore.workspace = true
+tar = "0.4.47"
